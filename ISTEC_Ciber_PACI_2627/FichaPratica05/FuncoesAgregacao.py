@@ -1,4 +1,3 @@
-from itertools import count
 
 print("=========== Funções de Agregação ===========")
 
